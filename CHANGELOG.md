@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Fixed
+- \`go install\` and \`go build\` failed because \`cmd/library\` imported a package that was not in \`main\` (#88).
+
+### Removed
+- The \`library thea get-artifact\` command. The address it fetches its manifest from now returns 404.
+
 ## [0.6.0] - 2025-12-05
 
 ### Added
@@ -265,7 +273,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <!--
 Link Definitions
 -->
-[Unreleased]: https://github.com/contextvibes/cli/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/contextvibes/cli/compare/v0.6.0...HEAD
 [0.4.1]: https://github.com/contextvibes/cli/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/contextvibes/cli/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/contextvibes/cli/compare/v0.2.0...v0.3.0
