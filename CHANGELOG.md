@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - \`go install\` and \`go build\` failed because \`cmd/library\` imported a package that was not in \`main\` (#88).
 
 ### Removed
-- The \`library thea get-artifact\` command. The manifest it needs no longer exists.
+- The \`library thea get-artifact\` command. The address it fetches its manifest from now returns 404.
 
 ## [0.6.0] - 2025-12-05
 
