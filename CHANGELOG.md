@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [Unreleased]
+## [0.6.1] - 2026-12-28
 
 ### Fixed
 - \`go install\` and \`go build\` failed because \`cmd/library\` imported a package that was not in \`main\` (#88).
@@ -273,7 +273,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <!--
 Link Definitions
 -->
-[Unreleased]: https://github.com/contextvibes/cli/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/contextvibes/cli/compare/v0.6.1...HEAD
+[0.6.1]: https://github.com/contextvibes/cli/compare/v0.6.0..v0.6.1
 [0.4.1]: https://github.com/contextvibes/cli/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/contextvibes/cli/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/contextvibes/cli/compare/v0.2.0...v0.3.0
